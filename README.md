@@ -5,7 +5,7 @@ Developed a food delivery Web app, using Swiggy Restaurant Kaggle dataset having
 - Kaggle Dataset Link: https://www.kaggle.com/datasets/ashishjangra27/swiggy-restaurants-dataset
 - Headless Website:
   - ***Frontend*** is deployed in **Vercel**.
-  - ***Backend*** is deployed separately in **Digital Ocean** droplet.
+  - ***Backend*** is deployed separately in **Akamai Cloud Platform** linode.
   
 
 <img width="1900" height="928" alt="image" src="https://github.com/user-attachments/assets/1f213984-2952-45b8-9775-0b22abff7423" />
@@ -48,7 +48,7 @@ Developed a food delivery Web app, using Swiggy Restaurant Kaggle dataset having
 ## Backend RestAPI Docs
 Restful APIs are the only way to interact, configure filters in the website, select items, etc. Hence, an API doc is also developed for reference during development.
 \
-**API DOC LINK:** https://manasbishtsecond.me/docs
+**API DOC LINK:** [https://mybackendserver11.online/docs/](https://mybackendserver11.online/docs/)
 
 ## Feedback
 If you have any feedback, please reach out to me at manasbisht1142004@gmail.com.
